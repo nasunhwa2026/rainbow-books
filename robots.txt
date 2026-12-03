@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nasunhwa2026.github.io/rainbow-books/sitemap.xml
