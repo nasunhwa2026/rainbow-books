@@ -66,7 +66,8 @@ index.html            페이지 본문 + 픽셀 설정
 assets/style.css      디자인 (다크 네이비 #161D2F · 골드 #C59B43 · 크림)
 assets/app.js         픽셀 이벤트 + 세트 링크 스위치
 assets/cover-*.jpg    권별 표지
-assets/logo-160.png   헤더 로고
-assets/series-promo.png  시리즈 소개 이미지 (인스타 게시물 원본)
+assets/logo-160.png   헤더 로고 (인스타 프로필 로고를 160px로 줄인 것)
+assets/rainbowbooks-logo.png  로고 원본 1080px (인스타 프로필 이미지 그대로, 보관용)
+assets/series-promo.png  시리즈 소개 이미지 (인스타 게시물 원본 그대로)
 assets/og-card.jpg    링크 공유 미리보기
 ```
