@@ -383,6 +383,7 @@ a { color: inherit; text-decoration: none; }
   color: var(--ink);
   box-shadow: 0 10px 26px rgba(0, 0, 0, .22);
 }
+.book-body { min-width: 0; }
 .book-cover img {
   width: 100%;
   border-radius: 3px;
@@ -390,6 +391,7 @@ a { color: inherit; text-decoration: none; }
   border: 1px solid rgba(26, 33, 48, .12);
 }
 .book-kicker {
+  flex-wrap: wrap;
   font-size: 10.5px;
   letter-spacing: .06em;
   color: #8A7A56;
@@ -417,6 +419,7 @@ a { color: inherit; text-decoration: none; }
 .book-spec { font-size: 11.5px; color: #8C8577; margin-top: 7px; letter-spacing: .02em; }
 .book-foot {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
@@ -437,6 +440,11 @@ a { color: inherit; text-decoration: none; }
 .book-store-title { font-size: 1.28rem; color: var(--cream); margin-bottom: 8px; }
 .book-store-desc { font-size: 12.8px; color: #AEB6C8; margin-bottom: 16px; }
 .book-store .btn { margin-top: auto; }
+
+@media (max-width: 359px) {
+  .book { grid-template-columns: 76px 1fr; gap: 12px; padding: 14px; }
+  .book-title { font-size: 1.06rem; }
+}
 
 @media (min-width: 620px) {
   .books { grid-template-columns: repeat(2, 1fr); gap: 16px; }
