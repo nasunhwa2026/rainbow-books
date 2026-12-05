@@ -1,5 +1,5 @@
 /* ============================================================
-   RAINBOW BOOKS · Deep Intelligence Report Ⅰ–Ⅴ
+   RAINBOW BOOKS · 시즌 1–5 (전 25권)
    다크 네이비 + 골드 + 크림 · 모바일 퍼스트
    ============================================================ */
 
@@ -384,6 +384,7 @@ a { color: inherit; text-decoration: none; }
   box-shadow: 0 10px 26px rgba(0, 0, 0, .22);
 }
 .book-body { min-width: 0; }
+.book-cover { display: block; align-self: start; }
 .book-cover img {
   width: 100%;
   border-radius: 3px;
@@ -633,4 +634,217 @@ body { padding-bottom: 78px; }
 @media print {
   .mobile-bar, .site-head { display: none; }
   body { background: #fff; color: #000; }
+}
+
+/* ============================================================
+   시즌 1–5 확장 (2026-12-06)
+   ============================================================ */
+
+/* ---------- 히어로 시즌 바로가기 ---------- */
+.season-nav {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 26px 22px 6px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.season-nav::-webkit-scrollbar { display: none; }
+.season-pill {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  font-size: 12.8px;
+  letter-spacing: .01em;
+  color: var(--cream);
+  background: rgba(255, 255, 255, .04);
+  border: 1px solid rgba(197, 155, 67, .28);
+  transition: border-color .16s ease, background-color .16s ease;
+}
+.season-pill span {
+  font-family: var(--serif);
+  font-size: 11px;
+  color: var(--gold-lt);
+  letter-spacing: .06em;
+}
+.season-pill:hover {
+  border-color: var(--season-accent, var(--gold));
+  background: rgba(197, 155, 67, .1);
+}
+@media (min-width: 1000px) {
+  .season-nav { justify-content: center; }
+}
+
+/* ---------- 시즌 한눈에 ---------- */
+.seasons-section {
+  margin-top: clamp(40px, 8vw, 70px);
+  scroll-margin-top: calc(var(--head-h) + 14px);
+}
+.season-grid { display: grid; gap: 14px; }
+.season-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 20px 18px;
+  border-radius: var(--radius);
+  color: var(--cream);
+  background:
+    radial-gradient(420px 180px at 85% 0%, rgba(197, 155, 67, .12), transparent 70%),
+    linear-gradient(160deg, #202940 0%, #1A2233 65%, #151C2C 100%);
+  border: 1px solid rgba(197, 155, 67, .26);
+  border-top: 3px solid var(--season-accent, var(--gold));
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .26);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.season-card-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 10.5px;
+  letter-spacing: .18em;
+  font-weight: 700;
+  color: var(--gold);
+}
+.season-card-theme {
+  letter-spacing: .02em;
+  font-weight: 500;
+  color: #8E97AC;
+  text-align: right;
+}
+.season-card-title {
+  font-size: 1.35rem;
+  color: var(--cream);
+  margin-top: 2px;
+}
+.season-card-desc { font-size: 13px; color: #AEB6C8; line-height: 1.65; }
+.season-card-rail {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 5px;
+  margin-top: 10px;
+}
+.season-card-rail img {
+  width: 100%;
+  border-radius: 2px;
+  border: 1px solid rgba(255, 255, 255, .14);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .34);
+}
+.season-card-foot {
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 12.5px;
+  color: var(--gold-lt);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  justify-content: space-between;
+  border-top: 1px solid rgba(197, 155, 67, .18);
+}
+.season-card-foot span { color: #A9B1C4; }
+@media (hover: hover) {
+  .season-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(197, 155, 67, .5);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .34);
+  }
+}
+@media (min-width: 720px) { .season-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; } }
+@media (min-width: 1080px) { .season-grid { grid-template-columns: repeat(3, 1fr); } }
+
+.seasons-note {
+  margin-top: 18px;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: #98A0B4;
+}
+.seasons-note strong { color: var(--gold-lt); font-weight: 700; }
+
+/* ---------- 시즌 섹션 ---------- */
+.season {
+  margin-top: clamp(56px, 11vw, 96px);
+  scroll-margin-top: calc(var(--head-h) + 14px);
+}
+.season::before {
+  content: "";
+  display: block;
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(197, 155, 67, .28) 18%, rgba(197, 155, 67, .28) 82%, transparent);
+}
+.season-head {
+  position: relative;
+  margin: 0 auto clamp(20px, 4vw, 28px);
+  padding: clamp(26px, 5vw, 34px) 22px 0;
+  width: 100%;
+  max-width: var(--wrap);
+}
+.season-head::before {
+  content: "";
+  position: absolute;
+  left: 22px;
+  top: 12px;
+  width: 46px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--season-accent, var(--gold));
+}
+.season-title {
+  font-size: clamp(1.55rem, 5.6vw, 2.2rem);
+  color: var(--cream);
+  margin-bottom: 8px;
+}
+.season-desc { font-size: 14px; color: var(--on-navy-soft); max-width: 620px; }
+.season-meta {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 0;
+  margin: 16px 0 0;
+}
+.season-meta li {
+  font-size: 11.5px;
+  letter-spacing: .03em;
+  color: var(--gold-lt);
+  border: 1px solid rgba(197, 155, 67, .3);
+  background: rgba(197, 155, 67, .06);
+  border-radius: 999px;
+  padding: 5px 11px;
+}
+.season .books { max-width: var(--wrap); margin-inline: auto; padding-inline: 22px; }
+
+/* 시즌 세트 카드 */
+.season-set {
+  display: grid;
+  gap: 18px;
+  padding: 22px 20px;
+  border-radius: var(--radius);
+  background:
+    radial-gradient(480px 200px at 88% 0%, rgba(197, 155, 67, .15), transparent 70%),
+    linear-gradient(160deg, #232C41 0%, #1A2336 60%, #161E30 100%);
+  border: 1px solid rgba(197, 155, 67, .3);
+  border-top: 3px solid var(--season-accent, var(--gold));
+  box-shadow: 0 14px 32px rgba(0, 0, 0, .28);
+}
+.season-set-title { font-size: 1.24rem; color: var(--cream); margin-bottom: 6px; }
+.season-set-desc { font-size: 12.8px; color: #AEB6C8; }
+.season-set-note {
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: #9AA3B6;
+  line-height: 1.62;
+}
+.season-set-buy { padding-top: 16px; border-top: 1px solid rgba(197, 155, 67, .2); }
+.season-set .set-was { margin: 6px 0 14px; }
+@media (min-width: 620px) {
+  .season-set { grid-column: span 2; grid-template-columns: 1.35fr 1fr; align-items: center; }
+  .season-set-buy { padding-top: 0; padding-left: 22px; border-top: 0; border-left: 1px solid rgba(197, 155, 67, .2); }
 }
