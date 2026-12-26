@@ -848,3 +848,89 @@ body { padding-bottom: 78px; }
   .season-set { grid-column: span 2; grid-template-columns: 1.35fr 1fr; align-items: center; }
   .season-set-buy { padding-top: 0; padding-left: 22px; border-top: 0; border-left: 1px solid rgba(197, 155, 67, .2); }
 }
+
+/* ============================================================
+   Google Play Books · 입문 특가 (2026-12-26)
+   ============================================================ */
+.promo-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .03em;
+  color: #2A1E05;
+  background: linear-gradient(180deg, #E4CB95, #C9A253);
+  border-radius: 999px;
+  padding: 3px 10px;
+  white-space: nowrap;
+}
+
+/* 히어로 특가 스트립 */
+.hero-promo {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 14px;
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: rgba(197, 155, 67, .1);
+  border: 1px solid rgba(197, 155, 67, .42);
+  font-size: 13px;
+  color: var(--cream);
+  transition: border-color .18s ease, background-color .18s ease;
+}
+.hero-promo:hover { border-color: var(--gold-lt); background: rgba(197, 155, 67, .16); }
+.hero-promo strong {
+  font-family: var(--serif);
+  font-size: 1.18em;
+  font-weight: 400;
+  color: var(--gold-lt);
+}
+.hero-promo s { color: #8E97AC; font-size: 12px; }
+.hero-promo-period { font-size: 11.5px; color: #A9B1C4; letter-spacing: .02em; }
+
+/* 시즌 헤더의 Google Play 시리즈 링크 */
+.season-links { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+.season-links .btn { min-height: 40px; padding: 0 16px; font-size: 12.8px; }
+
+/* 책 카드의 두 스토어 버튼 */
+.book-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.book-btns .btn {
+  min-height: 40px;
+  padding: 0 13px;
+  font-size: 12.8px;
+}
+.btn-play {
+  color: var(--ink);
+  background: #FFFFFF;
+  border: 1px solid rgba(26, 33, 48, .24);
+  box-shadow: 0 4px 10px rgba(22, 29, 47, .08);
+}
+.btn-play:hover { background: #F4EEE0; border-color: rgba(26, 33, 48, .4); }
+
+/* 시즌 1 제1권 특가 줄 */
+.book-promo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 8px;
+  margin-top: 9px;
+}
+.book-promo .promo-was { font-size: 11.5px; color: #8C8577; }
+.book-promo .promo-period { font-size: 11px; color: #8C8577; letter-spacing: .01em; }
+
+/* 마무리 CTA 두 버튼 */
+.closing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.closing-actions .btn { flex: 1 1 220px; max-width: 320px; }
+
+/* 모바일 하단 바 3버튼 (크티 · Google Play) */
+@media (max-width: 759px) {
+  .mobile-bar { grid-template-columns: .9fr 1fr 1.12fr; }
+  .mobile-bar .btn { padding: 0 6px; font-size: 12.5px; }
+}

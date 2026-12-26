@@ -5,6 +5,9 @@
 
 - 공개 주소: <https://nasunhwa2026.github.io/rainbow-books/>
 - 크티 스토어: <https://ctee.kr/place/rainbowbooks/store>
+- Google Play Books: 시즌 1 <https://play.google.com/store/books/series?id=-FF8HQAAABCFTM> · 시즌 2 `tfJ8HQAAABDI7M` · 시즌 3 `FPN8HQAAABBp7M` · 시즌 4 `T_N8HQAAABAy7M` · 시즌 5 `cvN8HQAAABAP7M`
+  - 권별 링크는 카드의 `btn-play` 버튼 href, 상세 ID는 `season-registry.md`의 GGKEY를 `books.google.com/books?vid=GGKEY:…`의 canonical ID로 풀어 쓴다(GGKEY 직링크는 404).
+  - 시즌 1 제1권 Google Play 입문 특가 ₩6,900 (2026-12-23 ~ 2027-01-05) — 특가가 끝나면 히어로/1권 카드의 `promo-*` 요소를 바로 걷어낸다.
 
 ## 구성한 상품 (크티 30개)
 
@@ -61,7 +64,7 @@ window.RB_CONFIG = {
 | 가격 | `data-price`(숫자)와 카드 안 `<p class="price">` |
 | 시즌 강조색 | `<section class="season" style="--season-accent:#…">` |
 | 색·글꼴·여백 | `assets/style.css` 맨 위 `:root` 변수 |
-| 표지 이미지 | 시즌 1 `assets/cover-1~5.jpg`, 시즌 2~5 `assets/covers/s2-1.webp` … `s5-5.webp` |
+| 표지 이미지 | 시즌 1 `assets/cover-1~5.jpg`, 시즌 2~5 `assets/covers/s2-1.webp` … `s5-5.webp` (시즌 1·2는 2026-12-20 확정 새 표지 2:3 비율) |
 | 공유 미리보기 이미지 | `assets/og-card-25.jpg` (1200×630) |
 
 ## 4. 올리기
